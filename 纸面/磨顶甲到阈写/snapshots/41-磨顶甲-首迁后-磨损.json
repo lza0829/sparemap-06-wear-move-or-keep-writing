@@ -1,0 +1,130 @@
+[
+  {
+    "phys_no": 0,
+    "kind": "残留",
+    "wear": 5,
+    "soft_hits": 0,
+    "payload": "磨顶甲·磨顶第5笔",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 6,
+    "kind": "在用",
+    "wear": 4,
+    "soft_hits": 0,
+    "payload": "未阈6甲·第4笔",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 13,
+    "kind": "在用",
+    "wear": 1,
+    "soft_hits": 0,
+    "payload": "磨顶甲·到阈新字节·甲1",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 1,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主1",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 2,
+    "kind": "已坏",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "旧样2",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 3,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主3",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 4,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主4",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 5,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主5",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 7,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主7",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 8,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主8",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 9,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主9",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 10,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主10",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 11,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "主11",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 12,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "迁后2",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 14,
+    "kind": "备用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 15,
+    "kind": "备用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "",
+    "wear_limit": 5
+  }
+]

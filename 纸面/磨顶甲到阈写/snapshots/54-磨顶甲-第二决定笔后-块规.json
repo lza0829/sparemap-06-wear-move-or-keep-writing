@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "pick": "最小空闲号",
+  "exhausted": "拒写",
+  "soft_limit": 3,
+  "scrub": "入队擦",
+  "wear_limit": 5
+}

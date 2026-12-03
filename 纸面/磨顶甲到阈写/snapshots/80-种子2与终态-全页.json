@@ -1,0 +1,872 @@
+{
+  "块规": {
+    "id": 1,
+    "pick": "最小空闲号",
+    "exhausted": "拒写",
+    "soft_limit": 3,
+    "scrub": "入队擦",
+    "wear_limit": 5
+  },
+  "介质": [
+    {
+      "id": 1,
+      "name": "主存卡",
+      "data_count": 12,
+      "spare_count": 4,
+      "active": "是",
+      "frozen": "否"
+    },
+    {
+      "id": 2,
+      "name": "副卡",
+      "data_count": 8,
+      "spare_count": 3,
+      "active": "否",
+      "frozen": "否"
+    }
+  ],
+  "磨损": [
+    {
+      "phys_no": 0,
+      "kind": "残留",
+      "wear": 5,
+      "soft_hits": 0,
+      "payload": "磨顶甲·磨顶第5笔",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 7,
+      "kind": "残留",
+      "wear": 5,
+      "soft_hits": 0,
+      "payload": "磨顶半6·半截字节",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 13,
+      "kind": "残留",
+      "wear": 5,
+      "soft_hits": 0,
+      "payload": "磨顶甲·补磨第4笔",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 6,
+      "kind": "在用",
+      "wear": 4,
+      "soft_hits": 0,
+      "payload": "未阈6甲·第4笔",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 14,
+      "kind": "在用",
+      "wear": 1,
+      "soft_hits": 0,
+      "payload": "磨顶甲·到阈新字节·甲2",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 1,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主1",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 2,
+      "kind": "已坏",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "旧样2",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 3,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主3",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 4,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主4",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 5,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主5",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 8,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主8",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 9,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主9",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 10,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主10",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 11,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主11",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 12,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "迁后2",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 15,
+      "kind": "落空",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "",
+      "wear_limit": 5
+    }
+  ],
+  "映射": [
+    {
+      "id": 1,
+      "media_id": 1,
+      "lba": 0,
+      "phys_no": 14,
+      "generation": 3,
+      "align": "对齐"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "lba": 1,
+      "phys_no": 1,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 3,
+      "media_id": 1,
+      "lba": 2,
+      "phys_no": 12,
+      "generation": 2,
+      "align": "对齐"
+    },
+    {
+      "id": 4,
+      "media_id": 1,
+      "lba": 3,
+      "phys_no": 3,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 5,
+      "media_id": 1,
+      "lba": 4,
+      "phys_no": 4,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 6,
+      "media_id": 1,
+      "lba": 5,
+      "phys_no": 5,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 7,
+      "media_id": 1,
+      "lba": 6,
+      "phys_no": 6,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 8,
+      "media_id": 1,
+      "lba": 7,
+      "phys_no": 15,
+      "generation": 2,
+      "align": "错位"
+    },
+    {
+      "id": 9,
+      "media_id": 1,
+      "lba": 8,
+      "phys_no": 8,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 10,
+      "media_id": 1,
+      "lba": 9,
+      "phys_no": 9,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 11,
+      "media_id": 1,
+      "lba": 10,
+      "phys_no": 10,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 12,
+      "media_id": 1,
+      "lba": 11,
+      "phys_no": 11,
+      "generation": 1,
+      "align": "对齐"
+    }
+  ],
+  "盘面": [
+    {
+      "phys_no": 0,
+      "kind": "残留",
+      "payload": "磨顶甲·磨顶第5笔",
+      "wear": 5,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 1,
+      "kind": "在用",
+      "payload": "主1",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 1,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 2,
+      "kind": "已坏",
+      "payload": "旧样2",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 3,
+      "kind": "在用",
+      "payload": "主3",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 3,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 4,
+      "kind": "在用",
+      "payload": "主4",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 4,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 5,
+      "kind": "在用",
+      "payload": "主5",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 5,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 6,
+      "kind": "在用",
+      "payload": "未阈6甲·第4笔",
+      "wear": 4,
+      "soft_hits": 0,
+      "lba": 6,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 7,
+      "kind": "残留",
+      "payload": "磨顶半6·半截字节",
+      "wear": 5,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 8,
+      "kind": "在用",
+      "payload": "主8",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 8,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 9,
+      "kind": "在用",
+      "payload": "主9",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 9,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 10,
+      "kind": "在用",
+      "payload": "主10",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 10,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 11,
+      "kind": "在用",
+      "payload": "主11",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 11,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 12,
+      "kind": "在用",
+      "payload": "迁后2",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 2,
+      "align": "对齐",
+      "generation": 2
+    },
+    {
+      "phys_no": 13,
+      "kind": "残留",
+      "payload": "磨顶甲·补磨第4笔",
+      "wear": 5,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 14,
+      "kind": "在用",
+      "payload": "磨顶甲·到阈新字节·甲2",
+      "wear": 1,
+      "soft_hits": 0,
+      "lba": 0,
+      "align": "对齐",
+      "generation": 3
+    },
+    {
+      "phys_no": 15,
+      "kind": "落空",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 7,
+      "align": "错位",
+      "generation": 2
+    }
+  ],
+  "备块": [
+    {
+      "id": 16,
+      "media_id": 1,
+      "phys_no": 15,
+      "kind": "落空",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0
+    }
+  ],
+  "迁迹": [
+    {
+      "id": 7,
+      "media_id": 1,
+      "kind": "擦除",
+      "lba": null,
+      "from_phys": 7,
+      "to_phys": null,
+      "detail": "入队",
+      "at": "2026-12-02T17:03:40Z"
+    },
+    {
+      "id": 6,
+      "media_id": 1,
+      "kind": "半截",
+      "lba": 7,
+      "from_phys": 7,
+      "to_phys": 15,
+      "detail": "映射指空",
+      "at": "2026-12-02T17:03:40Z"
+    },
+    {
+      "id": 5,
+      "media_id": 1,
+      "kind": "磨损先迁",
+      "lba": 0,
+      "from_phys": 13,
+      "to_phys": 14,
+      "detail": "磨顶甲·到阈新字节·甲2",
+      "at": "2026-12-02T17:03:37Z"
+    },
+    {
+      "id": 4,
+      "media_id": 1,
+      "kind": "擦除",
+      "lba": null,
+      "from_phys": 13,
+      "to_phys": null,
+      "detail": "入队",
+      "at": "2026-12-02T17:03:37Z"
+    },
+    {
+      "id": 3,
+      "media_id": 1,
+      "kind": "磨损先迁",
+      "lba": 0,
+      "from_phys": 0,
+      "to_phys": 13,
+      "detail": "磨顶甲·到阈新字节·甲1",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "kind": "擦除",
+      "lba": null,
+      "from_phys": 0,
+      "to_phys": null,
+      "detail": "入队",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 1,
+      "media_id": 1,
+      "kind": "迁写",
+      "lba": 2,
+      "from_phys": 2,
+      "to_phys": 12,
+      "detail": "种子迁写",
+      "at": "2026-12-02T00:00:00Z"
+    }
+  ],
+  "擦除": [
+    {
+      "id": 3,
+      "media_id": 1,
+      "phys_no": 7,
+      "state": "待擦",
+      "at": "2026-12-02T17:03:40Z"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "phys_no": 13,
+      "state": "待擦",
+      "at": "2026-12-02T17:03:37Z"
+    },
+    {
+      "id": 1,
+      "media_id": 1,
+      "phys_no": 0,
+      "state": "待擦",
+      "at": "2026-12-02T17:03:35Z"
+    }
+  ],
+  "在途": [
+    {
+      "id": 8,
+      "media_id": 1,
+      "lba": 7,
+      "phys_no": 15,
+      "generation": 2,
+      "align": "错位"
+    }
+  ],
+  "核读": [
+    {
+      "id": 42,
+      "media_id": 1,
+      "kind": "读回",
+      "ref_id": 7,
+      "projection": "失败",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 41,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 11,
+      "projection": "物11·对齐·主11",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 40,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 10,
+      "projection": "物10·对齐·主10",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 39,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 9,
+      "projection": "物9·对齐·主9",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 38,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 8,
+      "projection": "物8·对齐·主8",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 37,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 7,
+      "projection": "物15·错位·空",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 36,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 6,
+      "projection": "物6·对齐·未阈6甲·第4笔",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 35,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 5,
+      "projection": "物5·对齐·主5",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 34,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 4,
+      "projection": "物4·对齐·主4",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 33,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 3,
+      "projection": "物3·对齐·主3",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 32,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 2,
+      "projection": "物12·对齐·迁后2",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 31,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 1,
+      "projection": "物1·对齐·主1",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 30,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 0,
+      "projection": "物14·对齐·磨顶甲·到阈新字节·甲2",
+      "at": "2026-12-02T17:03:41Z"
+    },
+    {
+      "id": 29,
+      "media_id": 1,
+      "kind": "半截",
+      "ref_id": 7,
+      "projection": "物7有字节·物15空",
+      "at": "2026-12-02T17:03:40Z"
+    },
+    {
+      "id": 28,
+      "media_id": 1,
+      "kind": "读回",
+      "ref_id": 0,
+      "projection": "通过",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 27,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 11,
+      "projection": "物11·对齐·主11",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 26,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 10,
+      "projection": "物10·对齐·主10",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 25,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 9,
+      "projection": "物9·对齐·主9",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 24,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 8,
+      "projection": "物8·对齐·主8",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 23,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 7,
+      "projection": "物7·对齐·主7",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 22,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 6,
+      "projection": "物6·对齐·未阈6甲·第4笔",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 21,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 5,
+      "projection": "物5·对齐·主5",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 20,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 4,
+      "projection": "物4·对齐·主4",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 19,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 3,
+      "projection": "物3·对齐·主3",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 18,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 2,
+      "projection": "物12·对齐·迁后2",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 17,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 1,
+      "projection": "物1·对齐·主1",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 16,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 0,
+      "projection": "物14·对齐·磨顶甲·到阈新字节·甲2",
+      "at": "2026-12-02T17:03:38Z"
+    },
+    {
+      "id": 15,
+      "media_id": 1,
+      "kind": "映射",
+      "ref_id": 0,
+      "projection": "逻0→物14",
+      "at": "2026-12-02T17:03:37Z"
+    },
+    {
+      "id": 14,
+      "media_id": 1,
+      "kind": "读回",
+      "ref_id": 0,
+      "projection": "通过",
+      "at": "2026-12-02T17:03:36Z"
+    },
+    {
+      "id": 13,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 11,
+      "projection": "物11·对齐·主11",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 12,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 10,
+      "projection": "物10·对齐·主10",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 11,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 9,
+      "projection": "物9·对齐·主9",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 10,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 8,
+      "projection": "物8·对齐·主8",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 9,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 7,
+      "projection": "物7·对齐·主7",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 8,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 6,
+      "projection": "物6·对齐·未阈6甲·第4笔",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 7,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 5,
+      "projection": "物5·对齐·主5",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 6,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 4,
+      "projection": "物4·对齐·主4",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 5,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 3,
+      "projection": "物3·对齐·主3",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 4,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 2,
+      "projection": "物12·对齐·迁后2",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 3,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 1,
+      "projection": "物1·对齐·主1",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 0,
+      "projection": "物13·对齐·磨顶甲·到阈新字节·甲1",
+      "at": "2026-12-02T17:03:35Z"
+    },
+    {
+      "id": 1,
+      "media_id": 1,
+      "kind": "映射",
+      "ref_id": 0,
+      "projection": "逻0→物13",
+      "at": "2026-12-02T17:03:35Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "主存卡",
+    "data_count": 12,
+    "spare_count": 4,
+    "active": "是",
+    "frozen": "否"
+  },
+  {
+    "id": 2,
+    "name": "副卡",
+    "data_count": 8,
+    "spare_count": 3,
+    "active": "否",
+    "frozen": "否"
+  }
+]

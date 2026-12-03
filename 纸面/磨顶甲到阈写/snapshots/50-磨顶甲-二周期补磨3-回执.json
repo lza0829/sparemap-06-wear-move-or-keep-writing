@@ -1,0 +1,17 @@
+{
+  "request": {
+    "lba": 0,
+    "payload": "磨顶甲·补磨第3笔"
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 0,
+    "phys_no": 13,
+    "generation": 2,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "磨顶甲·补磨第3笔",
+    "wear": 4,
+    "soft_hits": 0
+  }
+}

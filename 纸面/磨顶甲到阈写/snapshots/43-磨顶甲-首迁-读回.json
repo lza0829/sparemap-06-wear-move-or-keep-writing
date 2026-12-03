@@ -1,0 +1,17 @@
+{
+  "request": {
+    "lba": 0
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 0,
+    "phys_no": 13,
+    "generation": 2,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "磨顶甲·到阈新字节·甲1",
+    "wear": 1,
+    "soft_hits": 0,
+    "verify": "通过"
+  }
+}

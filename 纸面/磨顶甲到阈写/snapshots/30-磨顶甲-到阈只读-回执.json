@@ -1,0 +1,16 @@
+{
+  "request": {
+    "lba": 0
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 0,
+    "phys_no": 0,
+    "generation": 1,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "磨顶甲·磨顶第5笔",
+    "wear": 5,
+    "soft_hits": 0
+  }
+}

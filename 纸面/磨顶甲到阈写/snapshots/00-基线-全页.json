@@ -1,0 +1,462 @@
+{
+  "块规": {
+    "id": 1,
+    "pick": "最小空闲号",
+    "exhausted": "拒写",
+    "soft_limit": 3,
+    "scrub": "入队擦",
+    "wear_limit": 5
+  },
+  "介质": [
+    {
+      "id": 1,
+      "name": "主存卡",
+      "data_count": 12,
+      "spare_count": 4,
+      "active": "是",
+      "frozen": "否"
+    },
+    {
+      "id": 2,
+      "name": "副卡",
+      "data_count": 8,
+      "spare_count": 3,
+      "active": "否",
+      "frozen": "否"
+    }
+  ],
+  "磨损": [
+    {
+      "phys_no": 0,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主0",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 1,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主1",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 2,
+      "kind": "已坏",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "旧样2",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 3,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主3",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 4,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主4",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 5,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主5",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 6,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主6",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 7,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主7",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 8,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主8",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 9,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主9",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 10,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主10",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 11,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "主11",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 12,
+      "kind": "在用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "迁后2",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 13,
+      "kind": "备用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 14,
+      "kind": "备用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "",
+      "wear_limit": 5
+    },
+    {
+      "phys_no": 15,
+      "kind": "备用",
+      "wear": 0,
+      "soft_hits": 0,
+      "payload": "",
+      "wear_limit": 5
+    }
+  ],
+  "映射": [
+    {
+      "id": 1,
+      "media_id": 1,
+      "lba": 0,
+      "phys_no": 0,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "lba": 1,
+      "phys_no": 1,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 3,
+      "media_id": 1,
+      "lba": 2,
+      "phys_no": 12,
+      "generation": 2,
+      "align": "对齐"
+    },
+    {
+      "id": 4,
+      "media_id": 1,
+      "lba": 3,
+      "phys_no": 3,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 5,
+      "media_id": 1,
+      "lba": 4,
+      "phys_no": 4,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 6,
+      "media_id": 1,
+      "lba": 5,
+      "phys_no": 5,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 7,
+      "media_id": 1,
+      "lba": 6,
+      "phys_no": 6,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 8,
+      "media_id": 1,
+      "lba": 7,
+      "phys_no": 7,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 9,
+      "media_id": 1,
+      "lba": 8,
+      "phys_no": 8,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 10,
+      "media_id": 1,
+      "lba": 9,
+      "phys_no": 9,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 11,
+      "media_id": 1,
+      "lba": 10,
+      "phys_no": 10,
+      "generation": 1,
+      "align": "对齐"
+    },
+    {
+      "id": 12,
+      "media_id": 1,
+      "lba": 11,
+      "phys_no": 11,
+      "generation": 1,
+      "align": "对齐"
+    }
+  ],
+  "盘面": [
+    {
+      "phys_no": 0,
+      "kind": "在用",
+      "payload": "主0",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 0,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 1,
+      "kind": "在用",
+      "payload": "主1",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 1,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 2,
+      "kind": "已坏",
+      "payload": "旧样2",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 3,
+      "kind": "在用",
+      "payload": "主3",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 3,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 4,
+      "kind": "在用",
+      "payload": "主4",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 4,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 5,
+      "kind": "在用",
+      "payload": "主5",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 5,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 6,
+      "kind": "在用",
+      "payload": "主6",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 6,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 7,
+      "kind": "在用",
+      "payload": "主7",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 7,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 8,
+      "kind": "在用",
+      "payload": "主8",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 8,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 9,
+      "kind": "在用",
+      "payload": "主9",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 9,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 10,
+      "kind": "在用",
+      "payload": "主10",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 10,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 11,
+      "kind": "在用",
+      "payload": "主11",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 11,
+      "align": "对齐",
+      "generation": 1
+    },
+    {
+      "phys_no": 12,
+      "kind": "在用",
+      "payload": "迁后2",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": 2,
+      "align": "对齐",
+      "generation": 2
+    },
+    {
+      "phys_no": 13,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 14,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    },
+    {
+      "phys_no": 15,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0,
+      "lba": null,
+      "align": "",
+      "generation": null
+    }
+  ],
+  "备块": [
+    {
+      "id": 14,
+      "media_id": 1,
+      "phys_no": 13,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0
+    },
+    {
+      "id": 15,
+      "media_id": 1,
+      "phys_no": 14,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0
+    },
+    {
+      "id": 16,
+      "media_id": 1,
+      "phys_no": 15,
+      "kind": "备用",
+      "payload": "",
+      "wear": 0,
+      "soft_hits": 0
+    }
+  ],
+  "迁迹": [
+    {
+      "id": 1,
+      "media_id": 1,
+      "kind": "迁写",
+      "lba": 2,
+      "from_phys": 2,
+      "to_phys": 12,
+      "detail": "种子迁写",
+      "at": "2026-12-02T00:00:00Z"
+    }
+  ],
+  "擦除": [],
+  "在途": [],
+  "核读": []
+}

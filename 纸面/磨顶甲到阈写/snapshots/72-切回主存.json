@@ -1,0 +1,13 @@
+{
+  "request": {
+    "media_id": 1
+  },
+  "response": {
+    "id": 1,
+    "name": "主存卡",
+    "data_count": 12,
+    "spare_count": 4,
+    "active": "是",
+    "frozen": "否"
+  }
+}

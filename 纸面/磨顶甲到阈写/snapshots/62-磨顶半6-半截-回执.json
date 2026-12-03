@@ -1,0 +1,17 @@
+{
+  "request": {
+    "lba": 7,
+    "payload": "磨顶半6·半截字节"
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 7,
+    "phys_no": 15,
+    "generation": 2,
+    "align": "错位",
+    "kind": "落空",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  }
+}

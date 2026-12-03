@@ -1,0 +1,29 @@
+[
+  {
+    "id": 25,
+    "media_id": 2,
+    "phys_no": 8,
+    "kind": "备用",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  },
+  {
+    "id": 26,
+    "media_id": 2,
+    "phys_no": 9,
+    "kind": "备用",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  },
+  {
+    "id": 27,
+    "media_id": 2,
+    "phys_no": 10,
+    "kind": "备用",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  }
+]

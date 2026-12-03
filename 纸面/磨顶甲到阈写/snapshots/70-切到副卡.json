@@ -1,0 +1,13 @@
+{
+  "request": {
+    "media_id": 2
+  },
+  "response": {
+    "id": 2,
+    "name": "副卡",
+    "data_count": 8,
+    "spare_count": 3,
+    "active": "是",
+    "frozen": "否"
+  }
+}

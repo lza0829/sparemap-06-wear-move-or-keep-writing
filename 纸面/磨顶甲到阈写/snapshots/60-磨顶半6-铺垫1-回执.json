@@ -1,0 +1,17 @@
+{
+  "request": {
+    "lba": 7,
+    "payload": "磨顶半6·磨顶第1笔"
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 7,
+    "phys_no": 7,
+    "generation": 1,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "磨顶半6·磨顶第1笔",
+    "wear": 1,
+    "soft_hits": 0
+  }
+}

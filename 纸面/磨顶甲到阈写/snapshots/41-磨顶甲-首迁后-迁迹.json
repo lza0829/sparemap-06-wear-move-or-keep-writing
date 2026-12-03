@@ -1,0 +1,32 @@
+[
+  {
+    "id": 3,
+    "media_id": 1,
+    "kind": "磨损先迁",
+    "lba": 0,
+    "from_phys": 0,
+    "to_phys": 13,
+    "detail": "磨顶甲·到阈新字节·甲1",
+    "at": "2026-12-02T17:03:35Z"
+  },
+  {
+    "id": 2,
+    "media_id": 1,
+    "kind": "擦除",
+    "lba": null,
+    "from_phys": 0,
+    "to_phys": null,
+    "detail": "入队",
+    "at": "2026-12-02T17:03:35Z"
+  },
+  {
+    "id": 1,
+    "media_id": 1,
+    "kind": "迁写",
+    "lba": 2,
+    "from_phys": 2,
+    "to_phys": 12,
+    "detail": "种子迁写",
+    "at": "2026-12-02T00:00:00Z"
+  }
+]

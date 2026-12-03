@@ -1,0 +1,90 @@
+[
+  {
+    "phys_no": 0,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副0",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 1,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副1",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 2,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副2",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 3,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副3",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 4,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副4",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 5,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副5",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 6,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副6",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 7,
+    "kind": "在用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "副7",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 8,
+    "kind": "备用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 9,
+    "kind": "备用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "",
+    "wear_limit": 5
+  },
+  {
+    "phys_no": 10,
+    "kind": "备用",
+    "wear": 0,
+    "soft_hits": 0,
+    "payload": "",
+    "wear_limit": 5
+  }
+]

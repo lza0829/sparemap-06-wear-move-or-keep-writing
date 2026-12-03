@@ -1,0 +1,17 @@
+{
+  "request": {
+    "lba": 6,
+    "payload": "未阈6甲·第3笔"
+  },
+  "response": {
+    "media_id": 1,
+    "lba": 6,
+    "phys_no": 6,
+    "generation": 1,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "未阈6甲·第3笔",
+    "wear": 3,
+    "soft_hits": 0
+  }
+}
